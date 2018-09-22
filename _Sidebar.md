@@ -1,3 +1,3 @@
 Index
 
-[Git情報がなくてもビルドできるようにする (Close #148) #191](https://github.com/sakura-editor/sakura/pull/191)
+10. [Home](https://github.com/KABE-Calendar/test/wiki)
