@@ -1,6 +1,7 @@
 Index
 
 001. [Home](https://github.com/KABE-Calendar/test/wiki)
+ 00. [Home](https://github.com/KABE-Calendar/test/wiki)
 001. [Home](https://github.com/KABE-Calendar/test/wiki)
 001. [Home](https://github.com/KABE-Calendar/test/wiki)
 001. [Home](https://github.com/KABE-Calendar/test/wiki)
